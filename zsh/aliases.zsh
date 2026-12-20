@@ -16,7 +16,7 @@ alias :qw='exit'
 alias sss='compile_zshrc && source ~/dotfiles/zsh/.zshrc'
 alias b='nvim $HOME/dotfiles/zsh/.zshrc'
 
-alias uptime='uptime -p'
+alias uptime='uptime'
 alias btop='btop --force-utf'
 alias y='yazi'
 alias meat='grep "^\s*[^#;]"'

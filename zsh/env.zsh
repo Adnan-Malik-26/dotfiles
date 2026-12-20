@@ -28,6 +28,7 @@ path=(
   $HOME/.local/share/bob/nvim-bin
   $GOBIN
   $HOME/.spicetify
+  /usr/bin/ardia
   $path
 )
 typeset -U path
