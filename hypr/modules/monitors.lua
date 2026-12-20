@@ -7,7 +7,7 @@ hl.monitor({ output = "eDP-1", mode = "1920x1080@60.02", position = "0x0", scale
 -- hl.monitor({ output = "eDP-1", mode = "1920x1080@60.02", position = "0x360", scale = 1, vrr = 2 })
 --
 -- -- Prefer desc: (from `hyprctl monitors all`) over port names. Ports can renumber.
--- hl.monitor({ output = "HDMI-A-1", mode = "2560x1440@144", position = "1920x0", scale = 1, vrr = 0 })
+-- hl.monitor({ output = "HDMI-A-1", mode = "preferred", position = "1920x0", scale = 1, vrr = 0 })
 --
 -- -- Fallback for unknown displays (projectors, TVs) so they get sane defaults
 -- hl.monitor({ output = "", mode = "preferred", position = "auto", scale = 1 })

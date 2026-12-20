@@ -26,16 +26,16 @@ hl.bind(mainMod .. " + B", hl.dsp.exec_cmd("rofi-books.sh"))
 -- ============================================================
 -- Session & System Utilities
 -- ============================================================
-hl.bind(mainMod .. " + ALT + L", hl.dsp.exec_cmd("/home/adnanmalik/.local/share/quickshell-lockscreen/lock.sh")) -- lock screen
-hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("hyprpicker -a")) -- color picker, autocopy to clipboard
-hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("qs -c main ipc call wallpaper toggle")) -- cycles wallpaper via awww
-hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd("qs -c main ipc call menu toggle power")) -- rofi power menu
-hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("qs -c main ipc call notifications toggle")) -- toggle notification panel
-hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd("notify-send 'Notifications Cleared' && qs -c main ipc call notifications clear")) -- clear all notifications
+hl.bind(mainMod .. " + SHIFT + N", hl.dsp.exec_cmd("notify-send 'Notifications Cleared' && qs -c main ipc call notifications clear"))
+hl.bind(mainMod .. " + ALT + L", hl.dsp.exec_cmd("/home/adnanmalik/.local/share/quickshell-lockscreen/lock.sh"))
+hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("qs -c main ipc call network toggleBluetooth"))
+hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("qs -c main ipc call network toggleWifi"))
+hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd("qs -c main ipc call menu toggle power"))
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("qs -c main ipc call menu toggle clipboard"))
-hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("qs -c main ipc call network toggleWifi")) -- toggle wifi
-hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd("qs -c main ipc call network toggleBluetooth")) -- toggle bluetooth
+hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("qs -c main ipc call notifications toggle"))
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd("qs -c main ipc call wallpaper toggle"))
 hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("qs -c main ipc call pomo toggle "))
+hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("hyprpicker -a"))
 
 -- Screen OCR: region-capture as raw PNG bytes over stdin -> tesseract -> clipboard
 hl.bind(mainMod .. " + SHIFT + O", hl.dsp.exec_cmd(
